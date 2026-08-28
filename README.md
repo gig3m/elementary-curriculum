@@ -73,8 +73,13 @@ still reads correctly on GitHub and in Obsidian.
 
 ## Using it
 
-In the plugin's settings, set **Curriculum source** to either this repo's URL or
-a path to your own clone. A local path is read in place and never pulled, which
+Point the plugin at this repo:
+
+```bash
+omarchy bar set elementary curriculum https://github.com/gig3m/elementary-curriculum.git
+```
+
+Or at a path to your own clone. A local path is read in place and never pulled, which
 is the way to write lessons and see each save immediately.
 
 ## Licence
