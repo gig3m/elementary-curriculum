@@ -1,6 +1,46 @@
 # What a Command Is
 
-> **Not written yet.** This file is a placeholder so the section
-> reads end to end. Replace it with the real lesson.
+On the desktop you click things. In a terminal, you type words to tell the computer what to do. What you type is called a **command**.
 
-*The Terminal*
+## How a command works
+
+==A command is something you type, and pressing `Enter` sends it.== The computer reads it and does it. One command lists the files in a folder. Another makes a new folder. Another shows what day it is.
+
+A button can only do the one thing it was made for. A command does whatever word you type.
+
+## One command at a time
+
+When you type a command and press `Enter`, the computer does that one thing and stops. It waits for you to type another command. The computer does not remember what you typed. To do the same thing again, you type it again. There is no menu that says "last command."
+
+A drawing app stays open. You keep clicking, and it keeps waiting. A terminal is not like that. It takes one command and stops.
+
+## The name and the target
+
+The first word is the command's name. Any words after it are the **target** — the thing you want the command to work on.
+
+```bash
+echo hello
+```
+
+`echo` is the name, and it prints something. `hello` is the target, the thing it prints. Type that line and the word `hello` comes straight back.
+
+Some commands need a target. Some do not. `date` needs none, because there is only one thing it can tell you.
+
+## When something goes wrong
+
+If you type a command that does not exist, the computer tells you it does not understand. Spell it wrong and the same thing happens. There is no invisible autocorrect. The computer takes what you typed literally.
+
+> [!machine] On your computer
+> Open a terminal with `Super + T` (hold the key with the logo on it and press `T`). The short bit of text waiting there is the **prompt** — what the terminal shows when it is ready for you to type.
+
+## Try it
+
+1. Open the terminal if you have not already.
+2. Type `date` and press `Enter`.
+3. Notice that the computer printed today's date and the prompt comes back.
+4. Type `echo hello` and press `Enter`. The word `hello` comes back.
+5. Type `date` again. Same thing happens.
+
+## When you're done
+
+You should be able to type `date` in a terminal, press `Enter`, and see the result without thinking about what happens in between. You should be able to say which word in `echo hello` is the name and which is the target.

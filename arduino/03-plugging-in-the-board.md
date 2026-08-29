@@ -1,6 +1,41 @@
 # Plugging In the Board
 
-> **Not written yet.** This file is a placeholder so the section
-> reads end to end. Replace it with the real lesson.
+Before you can send code to the Arduino, the board has to be joined to your computer by a cable. The code travels down it into the board's memory.
 
-*Arduino*
+## The USB cable
+
+The Arduino board has a **USB port** — a rectangular socket on one edge where a cable fits. The two ends of the USB cable are different shapes. The squarer end goes into the board. The flatter, wider end goes into the computer. Each end only fits its own socket, so if it will not go in, try the other.
+
+Push each end in gently until it stops. There is no click — when it stops, it is in.
+
+> [!machine] On your computer
+> Your computer's USB port is on the back or sides of the monitor stand. It is the same rectangular slot you found on the board. Plug the flatter end there. That connection also powers the board.
+
+## The board's address
+
+Now the Arduino program has to find the board — its full name is the Arduino IDE, short for the window where you write and send code. It looks for a **port**, a name the computer gives the connection, like a mailbox address.
+
+Open the **Tools** menu at the top of the program and look for **Port**. You should see a name like `/dev/ttyUSB0` or `/dev/ttyACM0`. Click it. ==Seeing a port is not enough — you have to click it to choose it.==
+
+> [!machine] On your computer
+> Press `SUPER`, type `Arduino`, and open the program. Hold the `Alt` key — it sits just left of the space bar — and press `T` at the same time. That opens the **Tools** menu. Use the arrow keys to find **Port** and press `Enter`. Move to the port name with the up and down arrow keys, then press `Enter` to choose it.
+
+## Finding the right port
+
+If more than one port is listed, look for the one labeled `Arduino`. If none are, do this:
+
+1. Close the menu by pressing `Esc`.
+2. Unplug the cable from the computer, count to five, then plug it back in.
+3. Open **Tools** and **Port** again.
+
+The name that is there now, and was not before, is your board.
+
+> [!question] Try it
+> 1. Plug the squarer cable end into the board, the flatter end into the computer.
+> 2. Open the Arduino program.
+> 3. Open **Tools**, look at **Port**, and click the port.
+> 4. Write its name down.
+
+## When you're done
+
+You know the board is connected when the **Port** menu shows a port. You are ready to send code once you have chosen it and know its name.

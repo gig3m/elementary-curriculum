@@ -74,11 +74,16 @@ in particular.** Keep them apart:
 - The general idea goes in the prose. It stays true on any computer.
 - The specific keystroke goes in a `> [!machine] On your computer` callout.
 
-His machine runs **Omarchy**, which is Linux with the Hyprland window manager.
-That means: windows arrange themselves side by side rather than floating and
-overlapping; there are no desktop icons; there is no taskbar; and most things
-are done with the keyboard. `SUPER` is the key with the logo on it. Say what is
-true of his machine — do not describe a Windows or Mac desktop he does not have.
+His machine runs **Omarchy**: Linux with the Hyprland window manager. Windows
+tile side by side rather than floating and overlapping; there are no title
+bars, no desktop icons and no taskbar; most things are done with the keyboard.
+
+**Every keystroke and program name you write must come from
+[machine.md](machine.md).** That file was read off the running system. Do not
+recall a keybinding, do not reason one out, and do not copy one from another
+lesson — lessons have been wrong. If what you need is not in machine.md, leave
+it out and say the step is missing rather than inventing it. A wrong first
+keystroke teaches a child that the instructions lie, and he is right.
 
 ## Markdown you may use
 
