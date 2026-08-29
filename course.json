@@ -6,15 +6,76 @@
       "title": "Basics",
       "summary": "The floor everything else stands on. Not optional.",
       "lessons": [
-        { "id": "mouse",      "title": "The Mouse",                 "file": "basics/01-mouse.md" },
-        { "id": "windows",    "title": "Windows",                   "file": "basics/02-windows.md" },
-        { "id": "workspaces", "title": "Workspaces",                "file": "basics/03-workspaces.md" },
-        { "id": "files",      "title": "Files and Folders",         "file": "basics/04-files-and-folders.md" },
-        { "id": "manager",    "title": "The File Manager",          "file": "basics/05-file-manager.md" },
-        { "id": "names",      "title": "Filenames",                 "file": "basics/06-filenames.md" },
-        { "id": "dialogs",    "title": "Saving and Opening",        "file": "basics/07-saving-and-opening.md" },
-        { "id": "dragdrop",   "title": "Dragging Things Around",    "file": "basics/08-drag-and-drop.md" },
-        { "id": "rightclick", "title": "The Right-Click Menu",      "file": "basics/09-right-click.md" }
+        {
+          "id": "nobreak",
+          "title": "You Can't Break It",
+          "file": "basics/01-you-can-t-break-it.md"
+        },
+        {
+          "id": "mouse",
+          "title": "The Mouse",
+          "file": "basics/02-the-mouse.md"
+        },
+        {
+          "id": "keyboard",
+          "title": "The Keyboard",
+          "file": "basics/03-the-keyboard.md"
+        },
+        {
+          "id": "starting",
+          "title": "Starting a Program",
+          "file": "basics/04-starting-a-program.md"
+        },
+        {
+          "id": "windows",
+          "title": "Windows",
+          "file": "basics/05-windows.md"
+        },
+        {
+          "id": "workspaces",
+          "title": "Workspaces",
+          "file": "basics/06-workspaces.md"
+        },
+        {
+          "id": "files",
+          "title": "Files and Folders",
+          "file": "basics/07-files-and-folders.md"
+        },
+        {
+          "id": "manager",
+          "title": "The File Manager",
+          "file": "basics/08-the-file-manager.md"
+        },
+        {
+          "id": "names",
+          "title": "Filenames",
+          "file": "basics/09-filenames.md"
+        },
+        {
+          "id": "dialogs",
+          "title": "Saving and Opening",
+          "file": "basics/10-saving-and-opening.md"
+        },
+        {
+          "id": "copypaste",
+          "title": "Copy and Paste",
+          "file": "basics/11-copy-and-paste.md"
+        },
+        {
+          "id": "dragdrop",
+          "title": "Dragging Things Around",
+          "file": "basics/12-dragging-things-around.md"
+        },
+        {
+          "id": "rightclick",
+          "title": "The Right-Click Menu",
+          "file": "basics/13-the-right-click-menu.md"
+        },
+        {
+          "id": "deleting",
+          "title": "Deleting, and Getting It Back",
+          "file": "basics/14-deleting-and-getting-it-back.md"
+        }
       ]
     },
     {
@@ -22,10 +83,41 @@
       "title": "The Terminal",
       "summary": "Another window into the same files you already know how to find.",
       "lessons": [
-        { "id": "what",   "title": "What a Terminal Is",     "file": "cli/01-what-a-terminal-is.md" },
-        { "id": "here",   "title": "Opening One Right Here",  "file": "cli/02-opening-one-here.md" },
-        { "id": "look",   "title": "Looking Around",          "file": "cli/03-looking-around.md" },
-        { "id": "make",   "title": "Making a Folder",         "file": "cli/04-making-a-folder.md" }
+        {
+          "id": "what",
+          "title": "What a Terminal Is",
+          "file": "cli/01-what-a-terminal-is.md"
+        },
+        {
+          "id": "here",
+          "title": "Opening One Right Here",
+          "file": "cli/02-opening-one-right-here.md"
+        },
+        {
+          "id": "command",
+          "title": "What a Command Is",
+          "file": "cli/03-what-a-command-is.md"
+        },
+        {
+          "id": "look",
+          "title": "Looking Around",
+          "file": "cli/04-looking-around.md"
+        },
+        {
+          "id": "unstuck",
+          "title": "Tab, and Getting Unstuck",
+          "file": "cli/05-tab-and-getting-unstuck.md"
+        },
+        {
+          "id": "where",
+          "title": "Where Am I?",
+          "file": "cli/06-where-am-i.md"
+        },
+        {
+          "id": "make",
+          "title": "Making a Folder",
+          "file": "cli/07-making-a-folder.md"
+        }
       ]
     },
     {
@@ -33,9 +125,31 @@
       "title": "Arduino",
       "summary": "Finding code someone else wrote, and handing it to the board.",
       "lessons": [
-        { "id": "sketch", "title": "What a Sketch Is",        "file": "arduino/01-what-a-sketch-is.md" },
-        { "id": "find",   "title": "Finding the Right File",  "file": "arduino/02-finding-the-right-file.md" },
-        { "id": "upload", "title": "What Uploading Does",     "file": "arduino/03-what-uploading-does.md" }
+        {
+          "id": "sketch",
+          "title": "What a Sketch Is",
+          "file": "arduino/01-what-a-sketch-is.md"
+        },
+        {
+          "id": "find",
+          "title": "Finding the Right File",
+          "file": "arduino/02-finding-the-right-file.md"
+        },
+        {
+          "id": "board",
+          "title": "Plugging In the Board",
+          "file": "arduino/03-plugging-in-the-board.md"
+        },
+        {
+          "id": "upload",
+          "title": "What Uploading Does",
+          "file": "arduino/04-what-uploading-does.md"
+        },
+        {
+          "id": "stuck",
+          "title": "When It Won't Upload",
+          "file": "arduino/05-when-it-won-t-upload.md"
+        }
       ]
     },
     {
@@ -43,8 +157,21 @@
       "title": "Spike",
       "summary": "Two accents of the same language: blocks now, text later.",
       "lessons": [
-        { "id": "blocks", "title": "Blocks You Already Know", "file": "spike/01-blocks.md" },
-        { "id": "python", "title": "The Same Thing, Typed",   "file": "spike/02-the-same-thing-typed.md" }
+        {
+          "id": "blocks",
+          "title": "Blocks You Already Know",
+          "file": "spike/01-blocks-you-already-know.md"
+        },
+        {
+          "id": "sameidea",
+          "title": "The Same Idea, Two Ways",
+          "file": "spike/02-the-same-idea-two-ways.md"
+        },
+        {
+          "id": "python",
+          "title": "The Same Thing, Typed",
+          "file": "spike/03-the-same-thing-typed.md"
+        }
       ]
     },
     {
@@ -52,10 +179,31 @@
       "title": "Games",
       "summary": "The payoff, and a bit of computing history.",
       "lessons": [
-        { "id": "history", "title": "Where These Came From",  "file": "games/01-where-these-came-from.md" },
-        { "id": "get",     "title": "Getting the File",       "file": "games/02-getting-the-file.md" },
-        { "id": "place",   "title": "Putting It Somewhere",   "file": "games/03-putting-it-somewhere.md" },
-        { "id": "run",     "title": "Running It",             "file": "games/04-running-it.md" }
+        {
+          "id": "history",
+          "title": "Where These Came From",
+          "file": "games/01-where-these-came-from.md"
+        },
+        {
+          "id": "get",
+          "title": "Getting the File",
+          "file": "games/02-getting-the-file.md"
+        },
+        {
+          "id": "place",
+          "title": "Putting It Somewhere",
+          "file": "games/03-putting-it-somewhere.md"
+        },
+        {
+          "id": "keen",
+          "title": "Running Commander Keen",
+          "file": "games/04-running-commander-keen.md"
+        },
+        {
+          "id": "wolf",
+          "title": "Running Wolfenstein 3D",
+          "file": "games/05-running-wolfenstein-3d.md"
+        }
       ]
     }
   ]

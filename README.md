@@ -17,24 +17,38 @@ and a JSON index — readable on GitHub, in Obsidian, or in any editor.
 
 | Section | Lessons | What it is for |
 |---------|---------|----------------|
-| **Basics** | 9 | The floor. Mouse, windows, workspaces, files, folders, filenames, dialogs, drag-and-drop, right-click. |
-| **The Terminal** | 4 | A light bridge, not a destination: the terminal as another window into the same files. |
-| **Arduino** | 3 | Finding and handing off code someone else wrote. Not writing it. |
-| **Spike** | 2 | Blocks he already knows, then the same ideas typed out. |
-| **Games** | 4 | The payoff, and some computing history. |
+| **Basics** | 14 | The floor. Confidence, mouse, keyboard, launching, windows, workspaces, files, filenames, dialogs, copy/paste, right-click, deleting. |
+| **The Terminal** | 7 | A light bridge, not a destination: the terminal as another window into the same files. |
+| **Arduino** | 5 | Finding and handing off code someone else wrote — the computer half of [arduino-missions](https://github.com/gig3m/arduino-missions), which teaches the circuits. |
+| **Spike** | 3 | Blocks already known, then the same ideas typed out. |
+| **Games** | 5 | The payoff, and some computing history: Commander Keen and Wolfenstein 3D. |
 
 Basics unlocks everything and is not optional — you cannot pick an Arduino
 sketch, install a game, or use a terminal without knowing what a file is. The
 Terminal depends on Basics. Arduino and Spike run in parallel after it. Games
 sits at the end as the reward, and can be revisited whenever morale needs it.
 
+## Two courses, one jump
+
+This course teaches the **computer**. Its companion,
+[arduino-missions](https://github.com/gig3m/arduino-missions), teaches the
+**electronics** — 22 built-and-tested missions with breadboard photographs,
+meant to be printed. They meet at the Arduino section here: this course covers
+finding the sketch, plugging in the board, and what uploading does; the
+missions take over at the wiring.
+
 ## Status
 
-Two lessons are written: **The Mouse** and **Filenames**. The other twenty are
-placeholders that say so — the structure is real, the prose is not yet. Filenames
-is the one to read first if you want the intended voice: short sentences, one
-idea per heading, and a concrete "find it again tomorrow" test at the end
-rather than a quiz.
+Two lessons of 34 are written: **The Mouse** and **Filenames**. The rest are
+placeholders that say so — the structure is real, the prose is not yet.
+Filenames is the one to read first if you want the intended voice: short
+sentences, one idea per heading, and a concrete "find it again tomorrow" test
+at the end rather than a quiz.
+
+The course teaches how computers work in general *and* how one particular
+machine works. The general idea goes in the prose; the specific keystroke goes
+in a `> [!machine]` callout, so the machine-specific half stays visible and is
+the part a fork rewrites.
 
 ## Layout
 
@@ -62,6 +76,8 @@ Plain markdown, plus three extensions the reader understands:
 |--------|---|
 | `==marked==` | Highlight — the thing on the page they must not miss |
 | `> [!warning] Title` | Callout: an aside off the main thread |
+| `> [!machine] Title` | The bit that is true of *this* computer specifically |
+| `![alt](../images/x.png)` | A picture, with the alt text as its caption |
 | ```` ```bash ```` | A command to type, on its own selectable surface |
 
 Full contract, including what does not render:
