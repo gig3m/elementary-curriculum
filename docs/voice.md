@@ -107,6 +107,20 @@ missing-file error.
 Start the file with `# The Title` exactly matching the title in `course.json`.
 The reader strips it, so it appears once on screen and once on GitHub.
 
+## Before you commit
+
+Run the linter. It checks what can be checked without judgement — every
+`SUPER` combination against the real keybindings, program names against what is
+installed, placeholder text, word count, missing pictures, emoji, hedging:
+
+```bash
+tools/lint-lessons.py           # check
+tools/lint-lessons.py --binds   # and re-read the keybindings off this machine
+```
+
+It exists because three rounds of model review passed defects it catches on
+every run.
+
 ## The two written lessons
 
 `basics/02-the-mouse.md` and `basics/09-filenames.md` are the reference. Read

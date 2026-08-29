@@ -23,8 +23,10 @@ The command `ls` means "list". It shows you everything in the folder you are in.
 ## Try it
 
 1. Open a terminal with `SUPER` + `Return`.
-2. Open the file manager with `SUPER` + `Shift` + `F`.
-3. It opens in your Home folder — that is the same folder the terminal starts in. Compare the list it shows you to what the terminal shows you.
+2. Type `pwd` and press `Enter`. Read the answer out loud, one folder at a time.
+3. Type `ls` and press `Enter`. That is everything in the folder you are standing in.
+4. Open the file manager with `SUPER` + `Shift` + `F`.
+5. It opens in your Home folder — that is the same folder the terminal starts in. Compare the list it shows you to what `ls` showed you.
 
 ## When you're done
 

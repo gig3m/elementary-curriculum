@@ -1,5 +1,13 @@
 # This machine
 
+> **Read this first.** These facts were read off *a* machine running Omarchy —
+> an MSI desktop, chassis type `desktop`, no battery. The keybindings are
+> Omarchy defaults and should hold on any Omarchy install, but the installed
+> programs and the physical description are not guaranteed to match the machine
+> the reader is actually sitting at. Before handing the course to a new reader,
+> run `tools/lint-lessons.py --binds` on **their** machine: it re-reads the
+> bindings and reports any that no longer exist.
+
 Every `> [!machine] On your computer` callout must be true of the machine the
 reader is sitting at. **Nothing in this file may be guessed.** Each line below
 was read off the running system with `hyprctl binds` and `command -v`, not
@@ -12,6 +20,10 @@ guessing. A wrong first keystroke teaches a child that the instructions lie.
 ## The machine
 
 Omarchy: Arch Linux running the **Hyprland** window manager.
+
+It is a **desktop**, not a laptop: there is a tower with a power button on the
+front, and no battery. A lesson may say "the tower" and "the power button on
+the front".
 
 Windows **tile** — they arrange themselves side by side and do not overlap.
 There are no title bars, no minimise/maximise/close buttons, no desktop icons,
