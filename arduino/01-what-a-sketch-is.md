@@ -1,6 +1,6 @@
 # What a Sketch Is
 
-A **sketch** is code that tells an Arduino what to do. Sometimes you write it. To start with, you will use ones that came with the Arduino program. Your Arduino is a little computer that does not think on its own. It waits for instructions. Then it follows them over and over, until you give it different ones.
+A **sketch** is code that tells an Arduino what to do. Sometimes you write it. To start with, you will use sketches that somebody else has already written. Your Arduino is a little computer that does not think on its own. It waits for instructions. Then it follows them over and over, until you give it different ones.
 
 ## Code lives in a sketch
 
@@ -19,10 +19,10 @@ A sketch sits on your computer as a file, the same as any other file. When it is
 ==If you change the code, the board still runs the old version until you upload the new version.==
 
 > [!machine] On your computer
-> Open a terminal and type `ls ~/Arduino` and press Enter. That folder is where your sketches live. If it is empty, you have not made one yet.
+> Hold `SUPER` and press `Shift` and `F` to open the file manager. `SUPER` is the key with a logo on it, on the bottom row just left of the space bar. Hold it down while you press the other keys. The file manager is the window where you look through your files, and a sketch is one of the files in there.
 
 > [!question] Try it
-> Open a terminal. Run `ls ~/Arduino` and look at what comes back. Say out loud which of those things is a sketch and which is a folder. A sketch has `.ino` on the end. A folder does not.
+> Open the file manager with `SUPER` + `Shift` + `F` and look at what is in there. Say out loud which of those things is a sketch and which is a folder. A sketch has `.ino` on the end. A folder does not.
 
 ## When you're done
 

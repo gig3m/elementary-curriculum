@@ -72,6 +72,32 @@ Both are true; prefer the first, because it is one step and cannot be mistyped:
 1. `SUPER` + `Shift` + `F`.
 2. `SUPER` + `Alt` + `Space`, type `Files`, press `Enter`.
 
+## Things that are true everywhere, and here
+
+These are not Hyprland keybindings, so they are not in the table above — but
+they are verified on this machine and lessons **should** teach them. They are
+the "how computers work in general" half of the course.
+
+| Fact | Verified how |
+|------|--------------|
+| `Ctrl` + `C` copies and `Ctrl` + `V` pastes in ordinary programs | Standard in every GTK and Qt program on this machine |
+| `Ctrl` + `A` selects everything | Same |
+| `Ctrl` + `Z` undoes the last thing | Same |
+| `Ctrl` + `S` saves | Same |
+| `Esc` closes a menu or a box without choosing anything | Same |
+| `F2` renames the selected file in the file manager | Nautilus is installed |
+| The `Delete` key sends the selected file to Trash | Nautilus is installed |
+| `Tab` completes a half-typed command or filename in the terminal | The shell is zsh, with bash also installed; both complete on `Tab` |
+| Pressing `Tab` twice lists every name that matches | Same |
+| `ls`, `pwd`, `cd`, `mkdir`, `cat`, `cp`, `mv`, `rm` | All present; `cd` is a shell builtin |
+
+The login shell is **zsh**. `bash` is also installed. Tab completion works in
+both, so a lesson may say "press Tab" without qualification.
+
+Do not delete a step merely because it is not in the keybinding table. The
+table covers **window-manager** shortcuts. If a step uses one of the facts
+above, it is fine.
+
 ## Terminal copy and paste
 
 The terminal does not use `Ctrl+C` for copy — there, `Ctrl+C` stops whatever is

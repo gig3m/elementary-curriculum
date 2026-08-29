@@ -23,11 +23,11 @@ To find something, you open a folder and look at what is inside. Then you open a
 Folders are how you keep track of your own stuff.
 
 > [!machine] On your computer
-> The file manager is a window that shows the files and folders on your computer. Press `SUPER` (the key with the logo on it, on the bottom row, just left of the space bar) to open the launcher. Type `files` and press `Enter`. The file manager opens. Down the left side of the window is a list: Home, Desktop, Documents. Click Home to see your own folder.
+> The file manager is a window that shows the files and folders on your computer. `SUPER` is the key with the logo on it, on the bottom row, just left of the space bar. It does nothing on its own—you hold it down while you press another key. Hold `SUPER` and `Shift` and press `F`. The file manager opens. Down the left side of the window is a list: Home, Desktop, Documents. Click Home to see your own folder.
 
 ## Try it
 
-1. Press `SUPER` to open the launcher. Type `files` and press `Enter`. The file manager opens.
+1. Hold `SUPER` and `Shift` and press `F`. The file manager opens. If that does not work, hold `SUPER` and `Alt` and press `Space`, type `Files`, and press `Enter`.
 2. In the list down the left side of the window, click Home. That is your own folder.
 3. Look at the folders inside it. Read a few of the names out loud.
 

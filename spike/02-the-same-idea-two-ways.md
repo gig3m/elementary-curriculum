@@ -19,15 +19,16 @@ Text does the same thing with words and symbols — the brackets, dots and numbe
 Blocks let you focus on the idea, and the computer is forgiving about how you write them. Text has rules. Spell every word right, put the punctuation in the right spot, or it gives up. Once you build in blocks, you see patterns. You know what "repeat 10 times" looks like. Typing it later is not a new idea, only a new word for one you have.
 
 > [!machine] On your computer
-> Press `SUPER` (the key with the logo on it), type `spike`, and press `Enter`. The blocks live in colored panels on the left. The work area is the big empty space in the middle.
+> `SUPER` is the key with the logo on it, on the bottom row just left of the space bar. On its own it does nothing — you hold it down while you press another key. Hold `SUPER` and `Alt` and press `Space` to open the apps menu, where you type a program's name. Once Spike is on the screen, the blocks live in colored panels on the left. The work area is the big empty space in the middle.
 
 ## Try it
 
-1. Open Spike.
-2. Click the colored panel on the left that holds the waiting blocks.
-3. Drag a "wait 1 second" block into the work area.
-4. Point at it and say out loud: *pause for one second*. That is the idea, and `wait(1000)` is another shape for it.
-5. Drag a "turn right" block below it and let it snap.
+With Spike open on the screen:
+
+1. Click the colored panel on the left that holds the waiting blocks.
+2. Drag a "wait 1 second" block into the work area.
+3. Point at it and say out loud: *pause for one second*. That is the idea, and `wait(1000)` is another shape for it.
+4. Drag a "turn right" block below it and let it snap.
 
 ## When you're done
 

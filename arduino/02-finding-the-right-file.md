@@ -11,7 +11,7 @@ Most of the time you will use example sketches. These come with the Arduino prog
 ## Finding examples
 
 > [!machine] On your computer
-> Press `SUPER`, the key with the logo on it, near the bottom left of the keyboard. A box appears with a place to type. Type `arduino`. When the word Arduino IDE shows up in the list, press `Enter`. The program opens.
+> `SUPER` is the key with the logo on it, on the bottom row, just left of the space bar. It does nothing on its own. You hold it down while you press another key. Hold `SUPER` and `Alt` and press `Space`. The apps menu opens, with a place to type the name of a program.
 
 With the Arduino program open, look at the top of the window for the word `File`. Click `File`. A list drops down. Move the pointer to `Examples`. A second list slides out to the side. Move to `01.Basics`, then click `Blink`. A new window opens with the Blink code in it.
 
@@ -20,11 +20,11 @@ With the Arduino program open, look at the top of the window for the word `File`
 If you downloaded a sketch from the internet, it went to a folder called Downloads on your computer. To find it, you need to open your file manager, which is the program that shows you folders and files.
 
 > [!machine] On your computer
-> Press `SUPER`. A box appears with a place to type. Type `files`. When a file manager shows up in the list, press `Enter`. A window opens showing your folders. Down the left side is a list of folder names. Click `Downloads`. The middle of the window now shows what is inside it. Look for a name ending in `.ino`.
+> Hold `SUPER` and `Shift` and press `F`. That is one step, and there is nothing to mistype. If you would rather type it, hold `SUPER` and `Alt`, press `Space`, type `Files` with a capital F, and press `Enter`. Either way a window opens showing your folders. Down the left side is a list of folder names. Click `Downloads`. The middle of the window now shows what is inside it. Look for a name ending in `.ino`.
 
 ## Try it
 
-1. Press `SUPER`, type `arduino`, and press `Enter` when Arduino IDE shows up.
+1. Open the Arduino program.
 2. Click `File` at the top of the window.
 3. Move the pointer to `Examples`, then to `01.Basics`.
 4. Click `Blink`. The code opens in a new window.

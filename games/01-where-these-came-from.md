@@ -19,14 +19,14 @@ As computers got smaller and cheaper, more people learned to write programs. Mor
 Those old games did not disappear. People kept copies of them and put them on websites, so anyone can still play them. Those websites are where your own copy is going to come from.
 
 > [!machine] On your computer
-> Press `SUPER` (the key with the logo on it), type `firefox`, and press `Enter`. A window opens and fills the screen. The long box across the top is the address bar. Type `archive.org` there and press `Enter`, and you are looking at a website that keeps old software so it does not get lost.
+> Hold `SUPER` (the key with the logo on it) and press `Shift` + `B`. The web browser opens and fills the screen. `SUPER` on its own does nothing. It is a modifier, so you hold it down while you press another key. There is a second way in: `SUPER` + `Alt` + `Space` opens the apps menu, and you type `Chromium` there and press `Enter`. The long box across the top of the browser is the address bar, where the name of a website gets typed.
 
 ## Try it
 
-1. Press `SUPER`, type `firefox`, press `Enter`.
-2. Click once in the address bar at the top of the window.
-3. Type `archive.org` and press `Enter`.
-4. Look at the page. Somebody kept all of that on purpose.
+1. Hold `SUPER` and press `Shift` + `B`. The web browser opens.
+2. Close that window with `SUPER` + `W`.
+3. Open the browser the other way: `SUPER` + `Alt` + `Space`, type `Chromium`, press `Enter`.
+4. Find the address bar at the top of the window. That long box is where a website's name goes.
 
 ## Why this matters
 

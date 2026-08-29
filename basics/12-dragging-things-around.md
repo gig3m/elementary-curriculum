@@ -21,12 +21,12 @@ Click and hold on an empty spot in a folder, then drag. A box appears. Every fil
 Clicking is fast — press, let go. Dragging has a middle: you hold, move, then let go. This is where people get stuck. They let go too early, or they drag when they meant to click. Your hand learns the difference.
 
 > [!machine] On your computer
-> In Omarchy, windows sit side by side rather than float on top of each other. To open a file manager, press `SUPER` (the key with the logo on it), type `files`, and press Enter. Do it a second time for a second window. Omarchy puts them side by side, so you can drag files from one to the other.
+> In Omarchy, windows sit side by side rather than float on top of each other. To open a file manager, hold `SUPER` (the key with the logo on it) and `Shift` and press `F`. `SUPER` on its own does nothing — it only works while another key is pressed. Do it a second time for a second window. Omarchy puts them side by side, so you can drag files from one to the other.
 > Windows here have no corner to grab. To move one, hold `SUPER` and the left mouse button inside it and move the mouse. The windows swap places. To make it bigger or smaller, do the same with the right mouse button.
 
 ## Try it
 
-1. Press `SUPER`, type `files`, press Enter. Do it a second time for a second window.
+1. Hold `SUPER` and `Shift` and press `F`. Do it a second time for a second window.
 2. Open one folder in the left window and a different one in the right.
 3. Drag one file from the left window into the right window.
 4. Check that the file is gone from the left folder.

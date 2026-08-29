@@ -17,7 +17,7 @@ Look at the very start of the path. `/home` begins with a slash and has nothing 
 The file manager writes `Home / Documents / Photos`. The terminal writes `/home/kyle/Documents/photos`. Those are the same place, written two ways. `Home` is the folder named after you — `kyle` in the path. The file manager leaves off root and the `home` folder above your own, because you rarely need to think about them.
 
 > [!machine] On your computer
-> Hold down the `SUPER` key (the key with the logo on it). While holding it, press `T`. A terminal window appears. When you see the cursor, it is ready for you to type.
+> Hold down the `SUPER` key (the key with the logo on it, on the bottom row just left of the space bar). While holding it, press `Return`. A terminal window appears. When you see the cursor, it is ready for you to type.
 
 ## Try it
 

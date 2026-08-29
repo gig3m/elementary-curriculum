@@ -6,7 +6,7 @@ Every key does one thing when you press it, and something different when you hol
 
 ## Different kinds of keys
 
-The big middle section has letters and numbers. These are **character keys** — a character is one letter, number, or mark. Press `a` where you can type, and `a` appears. Hold Shift down, and while it is still down press `a`. You get a capital `A`.
+The big middle section has letters and numbers. These are **character keys** — a character is one letter, number, or mark. Press `a` where you can type, and `a` appears. Hold Shift down at the same time, and you get a capital `A` instead.
 
 Around the edges are **special keys**. **Space** is the long flat bar along the bottom, and it puts a space between words. ==Enter== is the big key on the right side of the letters. It finishes a line, or tells the computer "do this now." **Tab**, at the left end of the letters with two arrows on it, jumps to the next box when a page has several boxes. ==Esc== (Escape) is the top-left corner key. It means "stop, cancel this," and it is always safe.
 
@@ -17,14 +17,13 @@ Backspace is at the top right of the letter block. It removes the letter to the 
 "Press Escape" means push the key once and let go. "Hold Shift" means hold it while you press another key.
 
 > [!machine] On your computer
-> The **SUPER** key is the one with the logo on it, next to the left Control key. Hold SUPER and ALT and press the space bar to open the launcher, a search box where you type a program's name.
+> The **SUPER** key is the one with the logo on it, on the bottom row just left of the space bar. It is a modifier: pressing it on its own opens nothing. Hold SUPER and ALT and press the space bar to open the apps menu, a search box where you type a program's name. The simple text editor on this computer is called `omawrite`, and you type `Omawrite` to find it.
 
 > [!question] Try it
-> 1. Press `SUPER`, type `gedit`, and press `Enter`. A window opens with a big white space and a thin blinking line — your letters go where that line is.
+> 1. Hold SUPER and ALT and press the space bar. Type `Omawrite` and press `Enter`. A window opens with a big white space and a thin blinking line — your letters go where that line is.
 > 2. Type your name. For a capital letter, hold Shift while you press the letter.
-> 3. Press Backspace. The last letter goes away. Press it again.
-> 4. Press Enter. The blinking line drops to a new line.
-> 5. Press Space twice, then press the left arrow key. The line moves back.
+> 3. Type a few more words. Watch the blinking line move along ahead of your letters.
+> 4. Hold SUPER and press `W`. The window closes.
 
 ## When you're done
 

@@ -18,13 +18,15 @@ Now the Arduino program has to find the board — its full name is the Arduino I
 Open the **Tools** menu at the top of the program and look for **Port**. You should see a name like `/dev/ttyUSB0` or `/dev/ttyACM0`. Click it. ==Seeing a port is not enough — you have to click it to choose it.==
 
 > [!machine] On your computer
-> Press `SUPER`, type `Arduino`, and open the program. Hold the `Alt` key — it sits just left of the space bar — and press `T` at the same time. That opens the **Tools** menu. Use the arrow keys to find **Port** and press `Enter`. Move to the port name with the up and down arrow keys, then press `Enter` to choose it.
+> Open the program from the apps menu. Hold `SUPER` — the key with a logo on it, bottom row, just left of the space bar — and hold `Alt`, and press the space bar. That is the apps menu, where you type a program's name. `SUPER` on its own does nothing; it only works held down with another key.
+>
+> Then use the mouse. Click the word **Tools** at the top of the program, click **Port**, and click the port name.
 
 ## Finding the right port
 
 If more than one port is listed, look for the one labeled `Arduino`. If none are, do this:
 
-1. Close the menu by pressing `Esc`.
+1. Click somewhere outside the menu to close it.
 2. Unplug the cable from the computer, count to five, then plug it back in.
 3. Open **Tools** and **Port** again.
 

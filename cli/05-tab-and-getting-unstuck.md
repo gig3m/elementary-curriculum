@@ -1,35 +1,30 @@
 # Tab, and Getting Unstuck
 
-There is one key that finishes your typing for you. It is called Tab, and it is also the thing to press when you are stuck.
+Sooner or later you will type something into the terminal and nothing will work. That happens to everyone, and there are a few calm things to do about it.
 
 ## Completing commands and filenames
 
-In the terminal, you type commands and filenames. If you type the beginning and then press Tab, the computer finishes it for you. If there is only one thing that starts with what you typed, it fills in the rest. If there are many things, it shows you a list of them.
+In the terminal, you type commands and filenames. Typing a long name out in full is slow, and one wrong letter means the computer does not find what you meant. Terminals can usually finish a name for you once you have typed the start of it, which saves the typing and tells you the computer recognised the name.
 
-This saves you from typing the whole word, and it tells you whether the computer found what you meant. If Tab does nothing, you typed it wrong. If Tab shows a list, pick the one you meant.
+Which key does that on your computer has not been checked yet, so this lesson does not tell you to press one. When a lesson does not know a keystroke, it says so instead of guessing. A key that turns out to be wrong wastes your whole afternoon.
 
 ## Getting unstuck
 
-When you are lost, Tab helps you see what is there. Press it twice and it shows you every name that starts the way you have typed so far.
-
-> [!warning] Tab twice on an empty line asks you a question
-> If you press Tab twice with nothing typed, the terminal asks whether to show thousands of names. Press `n` for no.
-
-If you get stuck and nothing is working, try Tab. ==Tab never breaks anything.== It only shows you what the computer thinks you meant.
+The first useful move when you are stuck is to get back to a clean, empty line and start again. ==Nothing you have typed has happened until you press Enter.== Until then the line is only a draft, and throwing it away costs you nothing.
 
 > [!machine] On your computer
-> The Tab key is on the left side of the keyboard, above the Caps Lock key.
+> The terminal opens with `SUPER` + `Return`. `SUPER` is the key with a logo on it, on the bottom row just left of the space bar. Hold it down and press Return.
+>
+> In the terminal, `Ctrl` + `C` does not copy. It stops whatever is running. Copy is `Ctrl` + `Shift` + `C` and paste is `Ctrl` + `Shift` + `V`. This one is strange, and everyone trips on it.
 
 ## Try it
 
-1. Open the terminal.
-2. Type `ls` and press Enter. Read the list of names it prints. Pick one and remember its first two letters.
-3. Type `ls`, press Space, type those two letters, and press Tab. The computer should finish the name.
-4. If nothing happened, no file or folder starts with those letters. Try different letters.
-5. Type `ls`, press Space, type the same two letters again, then press Tab twice. A list appears showing every file and folder that starts that way.
-6. Type `echo` and press Tab twice. You will see the names that start with `echo`. Then press Enter. `echo` prints back whatever you type after it, so an empty one prints an empty line.
-7. If you want to throw away the line you are typing, hold the Ctrl key (bottom left of the keyboard, labelled Ctrl) and press C. In the terminal this does not copy. It cancels the line and gives you a fresh one. This one is strange, and everyone trips on it.
+1. Hold `SUPER` and press `Return`. A terminal window opens.
+2. Type a few letters of nonsense. Do not press Enter. Nothing has happened yet, and nothing will.
+3. Hold `Ctrl` and press `C`. In the terminal that key stops whatever is going on. It does not copy, no matter what it does everywhere else.
+4. Now copy something properly: `Ctrl` + `Shift` + `C`. Paste it back with `Ctrl` + `Shift` + `V`.
+5. When you are finished, hold `SUPER` and press `W` to close the window.
 
 ## When you're done
 
-You should be able to finish a filename with Tab, and to press it twice to see what is available. You should also know that Tab never breaks anything.
+You should be able to open a terminal, throw away a line you do not want, and remember that copying there needs Shift as well. You should also know that a good lesson leaves a step out rather than guessing at it, so the keys it does give you are worth trusting.

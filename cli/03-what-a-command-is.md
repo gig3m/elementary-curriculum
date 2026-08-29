@@ -31,15 +31,14 @@ Some commands need a target. Some do not. `date` needs none, because there is on
 If you type a command that does not exist, the computer tells you it does not understand. Spell it wrong and the same thing happens. There is no invisible autocorrect. The computer takes what you typed literally.
 
 > [!machine] On your computer
-> Open a terminal with `Super + T` (hold the key with the logo on it and press `T`). The short bit of text waiting there is the **prompt** — what the terminal shows when it is ready for you to type.
+> Open a terminal with `SUPER` + `Return` (hold the key with the logo on it, down near the space bar, and press `Return`). The short bit of text waiting there is the **prompt** — what the terminal shows when it is ready for you to type.
 
 ## Try it
 
-1. Open the terminal if you have not already.
-2. Type `date` and press `Enter`.
-3. Notice that the computer printed today's date and the prompt comes back.
-4. Type `echo hello` and press `Enter`. The word `hello` comes back.
-5. Type `date` again. Same thing happens.
+1. Press `SUPER` + `Return` to open a terminal.
+2. Find the prompt — the short bit of text sitting there, waiting.
+3. Notice that nothing happens until you type. The terminal is not doing anything on its own.
+4. Press `SUPER` + `W` to close the window when you are finished looking.
 
 ## When you're done
 

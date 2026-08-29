@@ -3,9 +3,11 @@
 A file manager is a window that shows you the files and folders on your computer. You use it to find things and organize them. Everything you make lives in a file or a folder. The file manager shows you all of them.
 
 > [!machine] On your computer
-> Press `SUPER` (the key with the logo on it). A menu with a search box appears at the top of the screen. Type `files` and press `Enter` (the big key on the right side of the keyboard). The file manager opens.
+> Hold `SUPER` and `Shift` down together, then press `F`. The file manager opens. `SUPER` is the key with the logo on it, on the bottom row just left of the space bar. On its own it does nothing — you always hold it down while you press another key.
 >
-> To go back, click the back arrow button at the top left of the window. Or hold `Alt` (next to the space bar, on the left) and press the left arrow key (the four arrow keys are in a group near the bottom right of the keyboard).
+> There is a second way, if you forget that one. Hold `SUPER` and `Alt` down together and press `Space`. A menu with a search box appears. Type `Files` and press `Enter` (the big key on the right side of the keyboard).
+>
+> To go back, click the back arrow button at the top left of the window.
 
 ## The path shows where you are
 

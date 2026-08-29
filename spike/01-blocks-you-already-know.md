@@ -19,7 +19,7 @@ Blocks let you see the whole program at once. You build by clicking and dragging
 Open Spike and you see a large empty area in the middle. On the left side are blocks organized by color. You drag one block to the middle, then another. If they fit, they snap together. Then you tell the computer to run what you built.
 
 > [!machine] On your computer
-> Open Spike by pressing `SUPER` and typing `spike`, then press `Enter`. The colored block panels are on the left. Turn the hub on by holding its round button until the lights come on. Plug it into the computer with the grey cable. When it is connected, the top of the window shows a small picture of the hub. When it is not, that spot says "Connect". The green play button with a triangle is at the top.
+> Programs open from the apps menu: hold `SUPER` and `Alt`, press `Space`, then type the name of the program you want. `SUPER` on its own is a modifier and opens nothing. The exact name to type for Spike is not written down yet, so ask an adult the first time and then remember it. The colored block panels are on the left. Turn the hub on by holding its round button until the lights come on. Plug it into the computer with the grey cable. When it is connected, the top of the window shows a small picture of the hub. When it is not, that spot says "Connect". The green play button with a triangle is at the top.
 
 ## Try it
 

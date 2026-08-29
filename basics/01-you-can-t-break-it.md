@@ -12,7 +12,7 @@ Real damage is physical: dropping it, spilling water on it. That does not happen
 
 You will end up somewhere you don't recognize. This is normal. The path back is always there.
 
-Press `Escape` — the key in the top left with the word "Esc" on it. It shuts any little list or box that has popped up. If that does not work, close the window. If you need to start completely fresh, turn the machine off and on again.
+The way out of almost anything is to close the window you are in. Whatever was on the screen goes with it, and the rest of the machine carries on as it was. If you need to start completely fresh, turn the machine off and on again.
 
 > [!machine] On your computer
 > To close the window you are in, hold `SUPER` — the key with the logo, near the space bar — and press `W`. The window disappears, and the other windows spread out to fill the space it leaves.
@@ -21,15 +21,15 @@ Press `Escape` — the key in the top left with the word "Esc" on it. It shuts a
 
 ## The rules
 
-One thing is actually true: ==you can't get somewhere you can't get back from==. To undo the last thing you did, hold the key marked `Ctrl` — bottom left of the keyboard — and press `Z`. Deleted things are not gone straight away either. There is a place they wait, and you will learn to open it.
+One thing is actually true: ==you can't get somewhere you can't get back from==. A window you close can be opened again. A screen that looks empty is not a screen that has lost your work. Deleted things are not gone straight away either. There is a place they wait, and you will learn to open it.
 
 You learn this computer by pushing buttons and seeing what they do. This is not a test. Nothing here is.
 
 ## Try it
 
 1. Hold `SUPER` and press `Return`, the wide key right of the letters. A window opens.
-2. Hold `SUPER` and press the space bar. A list of choices appears.
-3. Press `Escape`. The list goes away and nothing has changed.
+2. Hold `SUPER` and press `2`. The screen goes empty. Your window is not gone.
+3. Hold `SUPER` and press `1`. The window is back, exactly as you left it.
 4. Hold `SUPER` and press `W`. The window from step 1 closes.
 
 ## When you're done

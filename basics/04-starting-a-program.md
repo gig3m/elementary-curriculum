@@ -17,12 +17,12 @@ You do not have to remember where a program lives or hunt for an icon. You type 
 ==Open the launcher, type the name, press Enter.==
 
 > [!machine] On your computer
-> Hold SUPER (the key with the logo on it) and ALT, then press the space bar. A menu with a search box appears. This menu is the launcher. Type the name of a program, like `Files` or `Chromium` or `Spotify`. As you type, the computer shows only the programs that match. The first program in the list is already picked. Press Enter to start it. To pick a different one, press the down arrow key until the one you want is picked. Then press Enter. Press Esc to close the launcher without starting anything. SUPER+W closes a program that is running.
+> Hold SUPER (the key with the logo on it) and ALT, then press the space bar. A menu with a search box appears. This menu is the launcher. Type the name of a program, like `Files` or `Chromium` or `Omawrite`. As you type, the computer shows only the programs that match. When the one you want is showing, press Enter to start it. SUPER+W closes a program that is running.
 
 ## Try it
 
-1. Hold `SUPER` and `ALT` and press the space bar. Look at the launcher. Press `Esc` to close it.
-2. Open the launcher again. Type `file`. `Files` appears in the list, already picked.
+1. Hold `SUPER` and `ALT` and press the space bar. The launcher appears, with a search box waiting for you to type.
+2. Type `Files`. That is the name of the file manager, the program that shows you your files.
 3. Press `Enter`. Something new appears on the screen: a box with the program inside it.
 4. Press `SUPER+W` to close the program you just started. The screen goes back to how it was.
 

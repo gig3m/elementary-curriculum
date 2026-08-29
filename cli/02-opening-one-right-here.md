@@ -14,7 +14,7 @@ On your computer, windows appear when you ask for them. There is no desktop wher
 
 > [!machine] On your computer
 > 
-> Hold down the `SUPER` key — the key with a logo on it, on the bottom row, just left of the space bar. While holding it, press `T`. Then let go. A terminal window appears.
+> Hold down the `SUPER` key — the key with a logo on it, on the bottom row, just left of the space bar. While holding it, press `Return`. Then let go. A terminal window appears.
 
 The window will probably fill most of your screen. Your computer puts windows side by side, each one in its own part of the screen. You will see the dark background, the white text, and the cursor.
 
@@ -30,8 +30,7 @@ A terminal window closes with the keyboard too.
 
 1. Open a terminal using the keys above.
 2. Look at the lines at the top of the window. Notice that the cursor sits at the end of the last line of text.
-3. Press `Enter` without typing anything. A fresh line appears, with the cursor at the end of it again.
-4. Close the terminal. Hold `SUPER` and press `W`.
+3. Close the terminal. Hold `SUPER` and press `W`.
 
 ## When you're done
 

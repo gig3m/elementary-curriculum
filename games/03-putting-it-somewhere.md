@@ -19,11 +19,11 @@ To move a folder, you drag it. Press and hold the mouse button, move the folder 
 The sidebar solves that. It runs down the left side of the file manager window and lists your folders no matter which folder you are looking at. Every name in that list is a place you can drop a file onto.
 
 > [!machine] On your computer
-> Press `SUPER+E`, the shortcut you learned last time, to open the file manager. SUPER is the key with the logo on it, next to the space bar. Pressing SUPER on its own opens the launcher, the box you type a program's name into, which is not what you want here. To get back to your home folder, click **Home** in the sidebar on the left side of the window.
+> Press `SUPER` + `Shift` + `F` to open the file manager. SUPER is the key with the logo on it, next to the space bar. It is a modifier, so pressing it on its own does nothing: you hold it down while you press another key. If you would rather type the name, press `SUPER` + `Alt` + `Space`, type `Files` and press Enter. To get back to your home folder, click **Home** in the sidebar on the left side of the window.
 
 ## Try it
 
-1. Press `SUPER+E` to open the file manager.
+1. Press `SUPER` + `Shift` + `F` to open the file manager.
 2. Click Home in the sidebar.
 3. Right-click a blank part of the window where there are no file names. Choose Create Folder. Type `Games` and press Enter.
 4. Drag your new Games folder onto the sidebar and let go. Games joins the list and stays on screen from now on.

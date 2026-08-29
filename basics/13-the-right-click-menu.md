@@ -16,21 +16,19 @@ To use one, move the pointer down to it and click it once with the left button. 
 
 Some lines have an arrow pointing to the right. That arrow means there is a **submenu** — a second menu hiding behind that line. Rest your pointer on the line and the second menu slides out beside it.
 
-You open the menu by right-clicking with your mouse. If you change your mind, press `Esc` or click somewhere else. ==Nothing happens until you pick one. That is why right-click is always safe.==
+You open the menu by right-clicking with your mouse. Reading a menu costs you nothing. ==Nothing happens until you pick a line. That is why right-click is always safe.==
 
 > [!machine] On your computer
-> No mouse? Select the file with the arrow keys, then press `Shift`+`F10`. `F10` is in the row of F keys along the very top of the keyboard.
->
-> Some keyboards also have a menu key between the right `Alt` and the right `Ctrl`, with a tiny picture of a list on it. That key does the same thing on its own.
+> The menus you will practise on live in the file manager. Open it with `SUPER` + `Shift` + `F`. `SUPER` is the key with a logo on it, on the bottom row, just left of the space bar. Hold it down, hold `Shift` down, and press `F`.
 
 ## Try it
 
 1. Open the file manager the way you learned in The File Manager, so you can see some files.
 2. Right-click on a file. Read the menu. Delete is coming up next, so leave it alone for now.
 3. Right-click on an empty space in the same window. Notice how this menu is different.
-4. Rest your pointer on a line with an arrow. Watch the submenu appear. Press `Esc` to close the menu.
+4. Rest your pointer on a line with an arrow. Watch the submenu slide out beside it.
 5. Right-click a file, click Rename, and give it a new name. That is the menu doing something.
 
 ## When you're done
 
-You should be able to right-click on anything, read the menu, and pick a line by clicking it. You should know that you can always back out by pressing `Esc`.
+You should be able to right-click on anything, read the menu, and pick a line by clicking it. You should also be able to tell a line you can use from a pale one you cannot.

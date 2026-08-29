@@ -25,21 +25,20 @@ if the_ball.x > 500:
 
 ## Typing on your computer
 
-The keyboard is faster than the mouse when you want to type. Special keys help you fix mistakes or move around.
+The keyboard is faster than the mouse when you want to type. To type code, you open a text editor: a program that holds plain text and nothing else.
 
 > [!machine] On your computer
-> Hold `Shift` and press a letter to make it capital. Press `Backspace` to erase the letter to the left. Press `Enter` to start a new line. Use the arrow keys to move the **cursor** - the blinking line that shows where the next letter will appear. Press `SUPER`, the key with the logo on it. A menu with a search box appears at the top of the screen. Type `gedit` and press `Enter`. A blank white page opens. Whatever you type appears there.
+> `SUPER` is the key with a logo on it, on the bottom row, just left of the space bar. It does nothing on its own. You always hold it down while you press another key. Hold `SUPER` and `Alt` and press `Space`. The apps menu opens, and you type the name of the program you want there. Type `Omawrite` and press `Enter`. A blank page opens. Whatever you type appears there.
 
 Typing feels slow at first. After many times, it becomes faster than anything else.
 
 ## Try it
 
-1. Open the text editor.
+1. Open Omawrite.
 2. Type `if the_ball.x > 500:` exactly as written.
-3. Press `Enter` at the end of that line.
-4. Press the space bar four times to push the next line in.
-5. Type `the_ball.x = 0`.
-6. Read back what you typed and check every letter matches.
+3. Start a second line, pushed in from the left by four spaces.
+4. Type `the_ball.x = 0` on that second line.
+5. Read back what you typed and check every letter matches.
 
 ## When you're done
 

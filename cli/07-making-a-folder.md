@@ -34,17 +34,19 @@ You can use letters, numbers, and hyphens in a folder name.
 > ==Never put a space in a folder name. Use a hyphen instead.==
 
 > [!machine] On your computer
-> Hold down the `SUPER` key (the key with the logo on it) and press `T`. A terminal window appears. The prompt is the blinking line where you type. Type this command and press `Enter`:
->
-> ```bash
-> mkdir my-first-folder
-> ```
->
-> Then type `ls` and press `Enter` again. You will see the folder you made, listed with the other files.
+> Hold down the `SUPER` key (the key with the logo on it, on the bottom row just left of the space bar) and press `Return`. A terminal window appears. The prompt is the blinking line where you type.
+
+Once the terminal is open, type this command and press `Enter`:
+
+```bash
+mkdir my-first-folder
+```
+
+Then type `ls` and press `Enter` again. You will see the folder you made, listed with the other files.
 
 ## Try it
 
-1. Hold `SUPER` and press `T` to open the terminal.
+1. Hold `SUPER` and press `Return` to open the terminal.
 2. Type `mkdir projects` and press `Enter`.
 3. Type `ls` and press `Enter` to see it in the list.
 4. Type `cd projects` and press `Enter` to go inside that folder.

@@ -27,7 +27,7 @@ You type and press Enter. The computer does the command and prints the result. T
 A new terminal always starts in your home folder. That is the folder that holds all your own files.
 
 > [!machine] On your computer
-> Press `SUPER` (the key with the logo on it, near the space bar). A menu with a search box appears at the top of the screen. Type `kitty` — that is the name of the terminal program on your computer. Odd name. That is what to type. Press `Enter`. The terminal opens in a new window, side by side with whatever was already open. The text is white or coloured on a dark background.
+> Hold down `SUPER` (the key with the logo on it, on the bottom row just left of the space bar) and press `Return`. `SUPER` on its own does nothing — it is always held while you press another key. The terminal opens in a new window, side by side with whatever was already open. The text is white or coloured on a dark background. The terminal program on your computer is called `foot`. Odd name. You do not have to type it: `SUPER` + `Return` opens it for you.
 
 ## A door, not a different place
 

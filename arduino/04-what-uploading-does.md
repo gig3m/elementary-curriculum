@@ -14,17 +14,16 @@ When you upload, the computer reads the code from the file. Then it sends the co
 
 ## Try it
 
-1. Open the Arduino IDE — the program you write code in, the same Arduino program you used to find the sketch.
-2. Click the word **File** at the top left of the window, then **Open**, then find your `.ino` file. If you cannot find it, click **File**, then **Examples**, then **Basics**, then **Blink**.
-3. Check that the code is showing in the big white area.
-4. Click **Tools** at the top of the window. Board should say the name of your board, and Port should show the port name you wrote down last time. If either is empty, click it and pick the one there.
-5. Click the arrow button to upload.
-6. Wait for the words "Done uploading".
+1. In the Arduino IDE — the program you write code in — click the word **File** at the top left of the window, then **Open**, then find your `.ino` file. If you cannot find it, click **File**, then **Examples**, then **Basics**, then **Blink**.
+2. Check that the code is showing in the big white area.
+3. Click **Tools** at the top of the window. Board should say the name of your board, and Port should show the port name you wrote down last time. If either is empty, click it and pick the one there.
+4. Click the arrow button to upload.
+5. Wait for the words "Done uploading".
 
 > [!machine] On your computer
-> Press `SUPER` (the key with the logo on it, next to the space bar). Type `arduino`. Press `Enter`. The Arduino IDE window opens.
+> You open a program from the apps menu. Hold `SUPER` (the key with the logo on it, on the bottom row just left of the space bar) and `Alt`, and press `Space`. The apps menu opens. Type the program's name, then press `Enter`. `SUPER` on its own does nothing — it is only ever held down while you press another key.
 >
-> The upload button is an arrow pointing to the right. It is in the row of small buttons across the top of the window, near the left end. You can also hold `Ctrl` (the key marked Ctrl at the bottom left corner of the keyboard) and press U.
+> The upload button is an arrow pointing to the right. It is in the row of small buttons across the top of the window, near the left end.
 >
 > Messages scroll down the black strip along the bottom of the window. If red words appear instead, nothing is broken — the board just did not answer. The next page is about exactly that.
 

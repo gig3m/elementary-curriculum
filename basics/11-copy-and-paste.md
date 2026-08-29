@@ -14,34 +14,33 @@ You can copy something once and paste it into five different places. ==Copying s
 
 First you tell the computer what you want. That is selecting. For text, click at the start of what you want, then drag to the end. To select a file, click it once. What you select turns a different color.
 
-To select everything in a window — every word in a document, or every file in a folder — there is a shortcut.
+The keys for copying change from program to program. The ones below are for the terminal — the window where you type commands.
 
-The `Ctrl` key is at the bottom left of your keyboard. Alone it does nothing. It changes what other keys do. Hold Ctrl down, press C, then let both go.
+The `Ctrl` key is at the bottom left of your keyboard. Alone it does nothing. It changes what other keys do. You hold it down while you press another key, then let both go.
 
 > [!machine] On your computer
 >
-> To copy: press `Ctrl+C`.
+> `SUPER` + `Return` opens a terminal.
 >
-> To paste: press `Ctrl+V`.
->
-> To select all: press `Ctrl+A`.
+> In the terminal, copy is `Ctrl` + `Shift` + `C` and paste is `Ctrl` + `Shift` + `V`.
 
-> [!warning] Select all, then type, and it all disappears
+> [!warning] In the terminal, `Ctrl+C` does not copy
 >
-> After `Ctrl+A`, everything is selected. If you type a letter now, it replaces all of it. Press `Ctrl+Z` to undo.
+> There, `Ctrl+C` stops whatever is running. That is why copy needs `Shift` as well. This one is strange, and grown-ups trip on it too.
 
 ## Moving text between two windows
 
-On a tablet, you see everything at once. A window on a computer can cover another window. Copy and paste let you carry words from the one you can see to the one behind it.
+On a tablet, you see everything at once. Two windows on a computer sit side by side. Copy and paste let you carry words from the one you are typing in to the other.
 
 ## Try it
 
-Find a line of text in a document. Drag from the first letter to the last. Press `Ctrl+C`. Open a different document. Click where you want the text to go and press `Ctrl+V`. The text appears where the blinking line was.
-
-Click somewhere else and press `Ctrl+V` again. The words are still in the clipboard.
-
-Now a file. Click it once and press `Ctrl+C`. Open a folder in the file manager, click an empty part of the window, then press `Ctrl+V`.
+1. Press `SUPER` + `Return` to open a terminal.
+2. Type `ls` and press `Enter`. A list of names appears.
+3. Drag across one of those names, from its first letter to its last.
+4. Press `Ctrl` + `Shift` + `C`. Nothing looks different. The name is in the clipboard.
+5. Press `Ctrl` + `Shift` + `V`. The name appears where the blinking line was.
+6. Press `Ctrl` + `Shift` + `V` again. The words are still in the clipboard.
 
 ## When you're done
 
-You should be able to select text or a file, copy it with a keyboard shortcut, and paste it somewhere else.
+You should be able to select text, copy it, and paste it somewhere else, and know why the terminal wants `Shift` in its shortcut.

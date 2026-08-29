@@ -14,27 +14,24 @@ The game itself is simple. You are a soldier in a castle. You move through hallw
 
 Wolfenstein 3D is old enough that it needs help to run on a modern computer. The game was made for DOS, a system that does not exist anymore. ==Your computer has a program called DOSBox that pretends to be a DOS computer, so old games can still run.==
 
-> [!machine] On your computer
-> Open a terminal by pressing `SUPER` + `T`. `SUPER` is the key with the logo on it, near the bottom left of the keyboard. Type this command exactly as shown:
->
-> ```bash
-> dosbox ~/.local/share/wolfenstein-3d
-> ```
->
-> Press `Enter`. A black window opens with `Z:\>` and a blinking line at the end. That is where you type. Type `wolf3d` and press `Enter` to start the game.
+A **terminal** is a window where you type a command instead of clicking a picture. Old games are usually started that way, because they were made before there was anything to click.
 
-The arrow keys move you and turn you. The spacebar shoots. Press `Esc` to quit the game.
+> [!machine] On your computer
+> Open a terminal by pressing `SUPER` + `Return`. `SUPER` is the key with a logo on it, on the bottom row, just left of the space bar. Hold it down and press `Return`.
+>
+> The exact command that starts this game is not written down here yet. Ask the adult who set the computer up to type it with you the first time, and write it down when you see it.
+
+Inside the terminal, copying is strange, and everyone trips on it. `Ctrl` + `C` does not copy — it stops whatever is running. Copy is `Ctrl` + `Shift` + `C` and paste is `Ctrl` + `Shift` + `V`.
 
 ## Try it
 
-1. Open a terminal by pressing `SUPER` + `T`.
-2. Type `dosbox ~/.local/share/wolfenstein-3d` and press `Enter`.
-3. In the black window, type `wolf3d` and press `Enter`.
-4. Walk down one hallway and turn a corner.
-5. Press `Esc` to quit the game, then close the DOSBox window.
+1. Open a terminal by pressing `SUPER` + `Return`.
+2. Have the adult show you the command that starts the game, and type it yourself.
+3. Walk down one hallway and turn a corner.
+4. Close the window you are in with `SUPER` + `W` when you are finished.
 
 ## When you're done
 
 You have run one of the most famous games in computing history. You know a computer can show you a world with depth and let you walk inside it. The idea behind it — putting you inside the world instead of looking at it from outside — is still how video games work today.
 
-That is the last lesson. Tomorrow, open a terminal on your own and start Commander Keen without looking up how.
+That is the last lesson. Tomorrow, open a terminal on your own, without looking up which keys to press.
