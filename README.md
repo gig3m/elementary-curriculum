@@ -1,8 +1,8 @@
 # Elementary Curriculum
 
-A course for someone who has never used a real computer — written for a
-ten-year-old moving from an iPad to a Linux desktop, and usable by anyone
-teaching the same jump.
+A course for someone who has never used a real computer — written for a kid
+moving from an iPad to a Linux desktop, and usable by anyone teaching the same
+jump.
 
 It is the content half of [omarchy-elementary](https://github.com/gig3m/omarchy-elementary),
 an Omarchy shell plugin that renders these lessons in a window beside a
