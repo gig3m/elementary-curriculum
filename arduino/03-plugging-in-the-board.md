@@ -9,7 +9,7 @@ The Arduino board has a **USB port** — a rectangular socket on one edge where 
 Push each end in gently until it stops. There is no click — when it stops, it is in.
 
 > [!machine] On your computer
-> Your computer's USB port is on the back or sides of the monitor stand. It is the same rectangular slot you found on the board. Plug the flatter end there. That connection also powers the board.
+> Your computer is a tower standing beside the desk. Its USB ports are the same rectangular slots you found on the board — there are some on the front and more on the back. Either will do. Plug the flatter end into one of them. That connection also powers the board.
 
 ## The board's address
 

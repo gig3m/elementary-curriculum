@@ -38,7 +38,34 @@ NOT_INSTALLED = ["gedit", "firefox", "kitty", "thunar", "dolphin", "nemo",
 
 HEDGES = ["has not been checked", "not been verified", "we cannot tell you",
           "does not tell you to press", "not listed in machine",
-          "could not be verified", "unverified"]
+          "could not be verified", "unverified",
+          # A lesson that defers its own subject to an adult is not a lesson.
+          "not written down yet", "not written down here yet",
+          "ask an adult to check", "ask an adult the first time",
+          "find them out with an adult", "have the adult show you",
+          "ask a teacher to show you", "stop there"]
+
+# Things this machine does not have. A lesson describing one is telling the
+# reader to look for something that is not on the screen.
+ABSENT = {
+    r"\bon the desktop\b": "there is no desktop to click on",
+    r"\bright[- ]click .{0,20}\bdesktop\b": "there is no desktop to right-click",
+    r"\bdesktop icons?\b": "there are no desktop icons",
+    r"\btitle ?bars?\b": "tiled windows have no title bar",
+    r"\btask ?bars?\b": "there is no taskbar",
+    r"\bminimi[sz]e\b": "there is no minimise button",
+    r"\bmaximi[sz]e\b": "there is no maximise button",
+    r"\bstart menu\b": "there is no start menu",
+    r"\bDesktop folder\b": "XDG_DESKTOP_DIR points at home; no Desktop folder exists",
+}
+
+# Programs a lesson may tell the reader to open, and whether they are here.
+# Populated by --software, which checks the machine rather than trusting this.
+EXPECTED_SOFTWARE = {
+    "nautilus": True, "foot": True, "chromium": True, "omawrite": True,
+    "libreoffice": True,
+    "arduino": False, "dosbox": False, "spike": False,
+}
 
 BANNED_WORDS = ["simply", "obviously", "of course", "as you can see",
                 "just click", "just press", "just type"]
@@ -88,6 +115,17 @@ EMOJI = re.compile("[\U0001F300-\U0001FAFF←-⇿☀-➿]")
 
 
 def main():
+    if "--software" in sys.argv:
+        print("Checking the programs the lessons name...")
+        for prog in sorted(EXPECTED_SOFTWARE):
+            here = subprocess.run(["bash", "-lc", "command -v %s" % prog],
+                                  capture_output=True, text=True).returncode == 0
+            expected = EXPECTED_SOFTWARE[prog]
+            mark = "ok  " if here == expected else "DRIFT"
+            print("  %-5s %-12s installed=%s expected=%s"
+                  % (mark, prog, here, expected))
+        print()
+
     if "--binds" in sys.argv:
         print("Re-reading keybindings from the running system...")
         live = live_binds()
@@ -154,6 +192,23 @@ def main():
             for hedge in HEDGES:
                 if hedge in low:
                     failures.append("%s: hedges - %r" % (name, hedge))
+
+            for pattern, why in ABSENT.items():
+                if re.search(pattern, text, re.I):
+                    failures.append("%s: %s" % (name, why))
+
+            for prog, present in EXPECTED_SOFTWARE.items():
+                if present:
+                    continue
+                # Only an instruction to *use* the program counts. A passing
+                # mention - ".ino is an Arduino sketch" in a table of file
+                # extensions - needs nothing installed.
+                used = re.search(
+                    r"(open|start|run|launch|type|in) (the )?[`*]*%s" % prog,
+                    low) or re.search(r"%s (ide|program|app)" % prog, low)
+                if used:
+                    warnings.append("%s: tells the reader to use %s, which is "
+                                    "not installed" % (name, prog))
 
             for word in BANNED_WORDS:
                 if word in low:

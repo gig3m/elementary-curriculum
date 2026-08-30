@@ -24,7 +24,7 @@ The first time you save, you pick the name and the folder. After that, saving up
 
 To **open** a file means to load it from the disk back into a program, so you can change it again.
 
-There are two ways. The first is to double-click it in the file manager, the window from lesson 8 that shows your folders and files. The computer reads the extension and starts the right program.
+There are two ways. The first is to double-click it in the file manager, the window that shows your folders and files. The computer reads the extension and starts the right program.
 
 The second is to open a program first and use File > Open. That arrow means: click **File**, then click **Open** in the list that drops down. In LibreOffice Writer that menu is the row of words across the top.
 

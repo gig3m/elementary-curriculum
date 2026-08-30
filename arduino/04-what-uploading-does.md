@@ -14,7 +14,7 @@ When you upload, the computer reads the code from the file. Then it sends the co
 
 ## Try it
 
-1. In the Arduino IDE — the program you write code in — click the word **File** at the top left of the window, then **Open**, then find your `.ino` file. If you cannot find it, click **File**, then **Examples**, then **Basics**, then **Blink**.
+1. In the Arduino IDE — the program you write code in — click the word **File** at the top left of the window, then **Open**, then find your `.ino` file. If you cannot find it, click **File**, then **Examples**, then **01.Basics**, then **Blink**.
 2. Check that the code is showing in the big white area.
 3. Click **Tools** at the top of the window. Board should say the name of your board, and Port should show the port name you wrote down last time. If either is empty, click it and pick the one there.
 4. Click the arrow button to upload.

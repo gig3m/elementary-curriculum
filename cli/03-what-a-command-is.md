@@ -1,6 +1,6 @@
 # What a Command Is
 
-On the desktop you click things. In a terminal, you type words to tell the computer what to do. What you type is called a **command**.
+In the file manager you click things. In a terminal, you type words to tell the computer what to do. What you type is called a **command**.
 
 ## How a command works
 

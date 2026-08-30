@@ -110,6 +110,33 @@ Do not delete a step merely because it is not in the keybinding table. The
 table covers **window-manager** shortcuts. If a step uses one of the facts
 above, it is fine.
 
+## Software the course assumes, and whether it is here
+
+Checked with `pacman -Q`, `flatpak list` and `command -v`. A lesson must not
+tell the reader to open a program that is not installed.
+
+| Program | Needed by | Installed? |
+|---------|-----------|-----------|
+| Nautilus (`Files`) | Basics | yes |
+| `foot` terminal | The Terminal | yes |
+| Chromium | Games, Arduino | yes |
+| Omawrite | Basics, Spike | yes |
+| LibreOffice Writer | Basics | yes |
+| **Arduino IDE** | all 5 Arduino lessons | **NO** |
+| **DOSBox** | Games: Keen and Wolfenstein | **NO** |
+| **LEGO SPIKE** | all 3 Spike lessons | **NO**, and there is no Linux build |
+
+There is no `~/Arduino` sketchbook folder either, because the IDE has never
+run. LEGO publish no Linux SPIKE application at all: the realistic routes are
+the web app in Chromium, or Pybricks. Until one is chosen, the Spike lessons
+describe software that cannot be opened.
+
+## The home folder
+
+There is **no Desktop folder**. `XDG_DESKTOP_DIR` points at the home folder
+itself, so the file manager sidebar does not list one. The sidebar shows Home,
+Documents, Downloads, Music, Pictures, Videos and Trash.
+
 ## Terminal copy and paste
 
 The terminal does not use `Ctrl+C` for copy — there, `Ctrl+C` stops whatever is
