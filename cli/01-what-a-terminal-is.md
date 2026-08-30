@@ -17,10 +17,10 @@ You see a dark window. Most of it is a record of what you typed and what the com
 Your prompt looks like this:
 
 ```
-kyle@omarchy ~
+elliot@bumblebee ~
 ```
 
-`kyle` is who you are. `~` is your home folder. The prompt tells you both things at once.
+`elliot` is who you are. `~` is your home folder. The prompt tells you both things at once.
 
 You type and press Enter. The computer does the command and prints the result. Then it gives you a new prompt.
 

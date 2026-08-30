@@ -1,42 +1,62 @@
 # Running Commander Keen
 
-Commander Keen is the game you downloaded two lessons ago. Now you start it.
+Commander Keen is already on your computer, in your Games folder. This lesson
+starts it from the terminal.
 
 ## What Commander Keen is
 
-Commander Keen is a **platformer**, a game where you guide a small character along ledges, jumping over gaps. It came out in 1990. When it starts, you see a boy in a green helmet standing on a hillside of blue and yellow blocks.
+Keen is a **platformer** — a game where you guide a small character along
+ledges, jumping over gaps. It came out in 1990. When it starts, you see a boy
+in a green helmet on a hillside of blue and yellow blocks.
 
-Before games like this, computers were tools for work. Keen was so good that people bought a computer just to play it.
+Before games like this, most people thought of a computer as a tool for work.
+Keen was good enough that people bought a computer to play it.
 
-## Getting the game out of the box
+## A game made for a computer that no longer exists
 
-The file in your Games folder is a `.zip` — a box with the game squeezed inside. A program cannot run inside the box. Unpacking it is called **extracting**.
+Keen was written for **DOS**, the system computers used before Windows. DOS is
+gone, so the game cannot run here on its own.
+
+Instead your computer runs **DOSBox**, a program that pretends to be an old DOS
+computer. Keen runs inside the pretend computer without knowing anything has
+changed. ==Old programs keep working because something new pretends to be the
+old thing they expect.==
+
+## One word starts it
+
+You do not have to know where the game lives or which file inside it to run.
+Somebody wrote a short program called `keen` that knows all that. You type its
+name and press `Enter`.
 
 > [!machine] On your computer
-> Press `SUPER` + `Shift` + `F` to open the file manager. `SUPER` is the key with a logo on it, on the bottom row, just left of the space bar. Hold it down and press `Shift` and `F` with it.
-
-## Starting a program from the terminal
-
-The terminal is a place where you type commands instead of clicking buttons. ==Typing a program's location in the terminal starts that program.==
-
-Keen was made for **DOS**, the system computers used before Windows, so it cannot run here by itself. A program called **DOSBox** pretends to be a DOS computer, and a DOS game runs inside it.
-
-> [!machine] On your computer
-> Hold `SUPER` and press `Return` — the long key you press at the end of a line. A terminal opens.
+> Hold `SUPER` and press `Return` to open a terminal. Then type this and press
+> `Enter`:
 >
-> The exact command that starts Keen is not written down yet. Ask an adult to check it with you before you type anything, and write it here once you know it.
+> ```bash
+> keen
+> ```
+>
+> DOSBox opens in its own window and Keen starts. Use the arrow keys to walk,
+> `Ctrl` to jump and `Alt` to pogo. Press `Esc` to leave the game.
+>
+> When you have finished, close the window with `SUPER` + `W`.
 
-> [!warning] If the terminal answers "No such file or directory"
-> The game is not in that folder. Nothing is broken. Open the file manager, open your home folder, open Games, and check that a folder named `keen` is there with files inside. Then type the command again.
+> [!warning] If the terminal says `command not found`
+> Check your spelling. It is four letters, all lower case, with nothing after
+> it. Nothing is broken — the terminal takes what you type literally, and it
+> did not recognise the word.
 
 ## Try it
 
-1. Press `SUPER` + `Shift` + `F` to open the file manager, and open your Games folder.
-2. Right-click the `.zip` file and choose **Extract Here**. A new folder appears beside it.
-3. Right-click that new folder, choose **Rename**, and name it `keen`.
-4. Hold `SUPER` and press `Return` to open a terminal.
-5. Stop there. The command that starts the game, and the keys that make Keen run and jump, are not written down yet. Find them out with an adult before you go on.
+1. Hold `SUPER` and press `Return` to open a terminal.
+2. Type `keen` and press `Enter`.
+3. Walk right with the arrow keys until you reach a ledge, then jump with
+   `Ctrl`.
+4. Press `Esc` to quit, then close the window with `SUPER` + `W`.
+5. Open it once more, this time typing only `kee` and pressing `Tab` to let the
+   terminal finish the word for you.
 
 ## When you're done
 
-You should be able to get the game out of its box and open a terminal on your own. A program is a file in a folder, and naming that folder in the terminal is enough to start it.
+You should be able to start a game by typing one word in a terminal, and say
+why a program from 1990 needs DOSBox to run on a computer built this decade.

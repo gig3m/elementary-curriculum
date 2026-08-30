@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Verified with `hyprctl binds` on the target machine. --binds re-checks these.
 BOUND = {
     "SUPER+RETURN", "SUPER+SPACE", "SUPER+ALT+SPACE", "SUPER+SHIFT+F",
-    "SUPER+SHIFT+B", "SUPER+W", "SUPER+SHIFT+Q", "SUPER+F", "SUPER+TAB",
+    "SUPER+SHIFT+B", "SUPER+W", "SUPER+F", "SUPER+TAB",
     "SUPER+ESCAPE", "SUPER+LEFT", "SUPER+RIGHT", "SUPER+UP", "SUPER+DOWN",
     "SUPER+SHIFT+ALT+F", "SUPER+CTRL+C",
 }
@@ -61,10 +61,11 @@ ABSENT = {
 
 # Programs a lesson may tell the reader to open, and whether they are here.
 # Populated by --software, which checks the machine rather than trusting this.
+# Read off bumblebee, the machine the reader uses - not off a dev box.
 EXPECTED_SOFTWARE = {
     "nautilus": True, "foot": True, "chromium": True, "omawrite": True,
-    "libreoffice": True,
-    "arduino": False, "dosbox": False, "spike": False,
+    "libreoffice": True, "dosbox": True, "keen": True,
+    "arduino": False, "ecwolf": False, "spike": False,
 }
 
 BANNED_WORDS = ["simply", "obviously", "of course", "as you can see",

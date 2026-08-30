@@ -6,14 +6,14 @@ When you open the file manager, you can pick any folder you want. When you open 
 
 Right now in the terminal, you are in a specific folder. You can't see a window showing it, but you can ask the computer to tell you where you are.
 
-The command `pwd` is short for "print working directory" — *directory* is the computer's older word for folder, so it means *print the folder I am in*. The computer answers with something like `/home/kyle`. The slashes separate one folder from the next, and the first slash means the whole computer. So `/home/kyle` reads as: the whole computer, then the folder called `home`, then the folder called `kyle` inside it.
+The command `pwd` is short for "print working directory" — *directory* is the computer's older word for folder, so it means *print the folder I am in*. The computer answers with something like `/home/elliot`. The slashes separate one folder from the next, and the first slash means the whole computer. So `/home/elliot` reads as: the whole computer, then the folder called `home`, then the folder called `elliot` inside it.
 
 > [!machine] On your computer
 > To open a terminal, hold `SUPER` — the key with a logo on it, on the bottom row just left of the space bar — and press `Return`.
 
 ## What's in this folder
 
-The command `ls` means "list". It shows you everything in the folder you are in. You see files and folders mixed together. If nothing appears, the folder is empty. That is an answer, not an error. This is the same list you would see in the file manager — the terminal is showing you the same folder a different way. The file manager calls that folder Home. `Home` and `/home/kyle` are two ways of writing the same folder.
+The command `ls` means "list". It shows you everything in the folder you are in. You see files and folders mixed together. If nothing appears, the folder is empty. That is an answer, not an error. This is the same list you would see in the file manager — the terminal is showing you the same folder a different way. The file manager calls that folder Home. `Home` and `/home/elliot` are two ways of writing the same folder.
 
 ==The terminal and the file manager are looking at the same folders. Only the way they show them is different.==
 

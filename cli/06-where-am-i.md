@@ -1,12 +1,12 @@
 # Where Am I?
 
-You already know `pwd`. You type it, you press Enter, and the terminal answers with something like `/home/kyle/Downloads`. That answer is a **path** — the same kind of path the file manager shows at the top of its window. This lesson is about reading one.
+You already know `pwd`. You type it, you press Enter, and the terminal answers with something like `/home/elliot/Downloads`. That answer is a **path** — the same kind of path the file manager shows at the top of its window. This lesson is about reading one.
 
 **pwd** is short for "print working directory". Here *print* means write it on the screen, not on paper, and *working directory* is another name for the current directory you just learned. ==pwd tells you which folder the terminal is in right now.==
 
 ## Slashes separate folders
 
-A path is a list of folder names with a slash between each one. Read the path from left to right. Each name is a folder inside the one before it. In `/home/kyle/Downloads`, `Downloads` sits inside `kyle`, and `kyle` sits inside `home`. The last name is the folder you are in.
+A path is a list of folder names with a slash between each one. Read the path from left to right. Each name is a folder inside the one before it. In `/home/elliot/Downloads`, `Downloads` sits inside `elliot`, and `elliot` sits inside `home`. The last name is the folder you are in.
 
 ## The slash at the front
 
@@ -14,7 +14,7 @@ Look at the very start of the path. `/home` begins with a slash and has nothing 
 
 ## The same place, two ways
 
-The file manager writes `Home / Documents / Photos`. The terminal writes `/home/kyle/Documents/photos`. Those are the same place, written two ways. `Home` is the folder named after you — `kyle` in the path. The file manager leaves off root and the `home` folder above your own, because you rarely need to think about them.
+The file manager writes `Home / Documents / Photos`. The terminal writes `/home/elliot/Documents/photos`. Those are the same place, written two ways. `Home` is the folder named after you — `elliot` in the path. The file manager leaves off root and the `home` folder above your own, because you rarely need to think about them.
 
 > [!machine] On your computer
 > Hold down the `SUPER` key (the key with the logo on it, on the bottom row just left of the space bar). While holding it, press `Return`. A terminal window appears. When you see the cursor, it is ready for you to type.
