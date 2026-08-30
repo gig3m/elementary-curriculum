@@ -1,35 +1,36 @@
 # Blocks You Already Know
 
-You programmed Arduino by writing text. Now you are going to learn Spike, a program on your computer that makes your LEGO robot do things. Spike uses blocks — little pictures you drag and snap together instead of typing. The robot hub has to be switched on and connected before a program will run.
+You have built programs out of blocks before. You dragged a picture into place, snapped another underneath it, and pressed play. That was programming. Nobody was being gentle with you — that is what a program is.
 
-## Blocks are the same thing as text
+## A program is an order
 
-When you wrote Arduino code, you put instructions in order. Set a pin. Wait. Set the pin again. A block does exactly that, but you see a picture instead of words.
+A program is a list of instructions, in order. The computer does the first one, then the second, then the third. It never skips ahead and never guesses what you meant.
 
-`digitalWrite(LED, HIGH)` in Arduino and a "set LED to HIGH" block both tell the computer to turn the LED on. ==A block and a line of text can say the exact same thing.==
+A block is that instruction drawn as a picture. `run motor A for 1 rotation` is one instruction whether you drag it or type it. The shape on the screen changes. ==The instruction underneath is the same either way.==
 
-Blocks are also shaped to fit the right way. In Arduino you can type `digitalWrite(LED, HIGH` and forget the last curved bracket `)`. You get an error and must hunt for it. A block does not let you forget. It only snaps together when it is right.
+## What blocks do for you
 
-## Why blocks first
+Blocks are shaped so they only fit together the right way. A block that needs a number has a hole shaped for a number. You cannot leave a bracket off a block, because a block has no brackets.
 
-Blocks let you see the whole program at once. You build by clicking and dragging, like Lego. With text you type every word, then run it to hunt for spelling mistakes.
+When you type instead, nothing stops you. Miss one bracket and the program refuses to run. That is the price of typing, and there is something you get back for it.
 
-## The Spike workspace
+## What typing gives you
 
-Open Spike and you see a large empty area in the middle. On the left side are blocks organized by color. You drag one block to the middle, then another. If they fit, they snap together. Then you tell the computer to run what you built.
+Typing is faster once you know the words, the way writing is faster than picking letters out of a box. You can also see a long program all at once. Twenty blocks fill the screen; twenty typed lines fit in a corner of it.
 
-> [!machine] On your computer
-> Programs open from the apps menu: hold `SUPER` and `Alt`, press `Space`, then type the name of the program you want. `SUPER` on its own is a modifier and opens nothing. The exact name to type for Spike is not written down yet, so ask an adult the first time and then remember it. The colored block panels are on the left. Turn the hub on by holding its round button until the lights come on. Plug it into the computer with the grey cable. When it is connected, the top of the window shows a small picture of the hub. When it is not, that spot says "Connect". The green play button with a triangle is at the top.
+And typing is what people use. Blocks teach you the thinking. The thinking is the hard part, and you already have it.
 
-## Try it
+## Two names for the same hardware
 
-1. Open Spike.
-2. Turn the hub on and plug it in. Wait until the hub picture appears.
-3. On the left, click the yellow panel. Drag the block that says "when program starts" to the middle.
-4. Click the blue panel. Drag "run motor A for 1 rotation" below it and watch it snap.
-5. Click the orange panel. Drag "wait 1 second" below that.
-6. Press the play button. Motor A turns once. Then it waits one second and stops.
+Your LEGO hub is a small computer. It came with LEGO's own software on it, which understands blocks. It can also run different software that understands typed Python. Same hub, same motors, same wires — a different language spoken to it.
+
+The next two lessons put that second language on the hub and use it.
+
+> [!question] Try it
+> Think of a program you have already built with blocks. Say each block out loud in order, as a sentence beginning "then". "Start. Then run motor A. Then wait one second. Then stop."
+>
+> That list of sentences is the program. Everything after this is about how to write those same sentences down.
 
 ## When you're done
 
-Tomorrow, open Spike, build the same three blocks without looking at this page, and press play. If the robot does the same thing, you have it.
+You should be able to say what a program is without using the word block, and say one thing blocks make easy and one thing typing makes easy.

@@ -1,45 +1,51 @@
 # The Same Thing, Typed
 
-Blocks are one way to tell a computer what to do. Text is another way to say the same thing.
+Pybricks is on the hub. Now you write a program by typing it, and watch the hub do what you typed.
 
-When you drag a "wait 1 second" block in Spike, you are writing a sentence the computer understands. When you type code, you write that same sentence with your keyboard. ==Blocks and text are the same program written two ways.==
+## Connecting without a cable
 
-## Why type instead of blocks?
-
-Blocks are fast for small things. You snap them together with the mouse and you are done. Text takes longer, because you have to get every letter right.
-
-But text lets you see your whole program at once. Blocks take up a lot of screen, so you scroll back and forth. The same program in text fits in a smaller space.
-
-Text is also what real programmers use. Blocks teach you how to think. Text is the language programmers use everywhere.
-
-## What text code looks like
-
-Code is sentences. Here is one written in Python, a language programmers use:
-
-```
-if the_ball.x > 500:
-    the_ball.x = 0
-```
-
-`the_ball.x` is how far the ball is across the screen. `>` means "is bigger than". The `500` counts steps across the screen from the left edge. The colon at the end of the first line means "here is what to do about it". The second line is pushed in with four spaces, and those spaces are part of the instruction, not decoration.
-
-## Typing on your computer
-
-The keyboard is faster than the mouse when you want to type. To type code, you open a text editor: a program that holds plain text and nothing else.
+The cable was only for the install. From now on the browser talks to the hub over **Bluetooth** — a radio link between two things sitting near each other, with no wire.
 
 > [!machine] On your computer
-> `SUPER` is the key with a logo on it, on the bottom row, just left of the space bar. It does nothing on its own. You always hold it down while you press another key. Hold `SUPER` and `Alt` and press `Space`. The apps menu opens, and you type the name of the program you want there. Type `Omawrite` and press `Enter`. A blank page opens. Whatever you type appears there.
+> Hold `SUPER` and `Shift` and press `B` for the browser, then go to `code.pybricks.com`.
+>
+> Turn the hub on by pressing its round button. On the website, click the Bluetooth button and pick your hub from the list that appears.
 
-Typing feels slow at first. After many times, it becomes faster than anything else.
+## What a Python program looks like
+
+Here is a real one. It makes the light on the hub go red five times.
+
+```python
+from pybricks.hubs import PrimeHub
+from pybricks.parameters import Color
+from pybricks.tools import wait
+
+hub = PrimeHub()
+
+for i in range(5):
+    hub.light.on(Color.RED)
+    wait(1000)
+    hub.light.off()
+    wait(500)
+```
+
+Read it a line at a time. The three `from` lines fetch the parts of Python that know about hubs, colours and waiting. `hub = PrimeHub()` says which hub you mean, and gives it the short name `hub`. `for i in range(5):` means *do the next lines five times*.
+
+Then four instructions, in order: light on, wait, light off, wait. ==`wait(1000)` waits one thousand milliseconds, and a millisecond is a thousandth of a second — so that is one second.==
+
+Those four lines are pushed in from the left. The spaces are not decoration. They are how Python knows which lines belong to the `for`.
 
 ## Try it
 
-1. Open Omawrite.
-2. Type `if the_ball.x > 500:` exactly as written.
-3. Start a second line, pushed in from the left by four spaces.
-4. Type `the_ball.x = 0` on that second line.
-5. Read back what you typed and check every letter matches.
+1. Connect the hub over Bluetooth.
+2. Type the program above, exactly, including the spaces at the start of the four indented lines.
+3. Press the run button. The hub light blinks red five times.
+4. Change `wait(1000)` to `wait(200)` and run it again. The blinking is faster.
+5. Change `Color.RED` to `Color.GREEN` and run it again.
+
+> [!question] One more
+> Add `hub.speaker.beep()` on its own line after `hub.light.on(Color.RED)`, lined up with it. Run it. The hub beeps each time the light comes on.
 
 ## When you're done
 
-Take one block from your Spike program and write it as a line of text. If you can say out loud what your typed line tells the computer to do, you have it.
+You should be able to type a short program, run it, change one number, and predict what changes. That is the whole loop, and it is the same loop programmers use all day.

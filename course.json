@@ -155,7 +155,7 @@
     {
       "id": "spike",
       "title": "Spike",
-      "summary": "Two accents of the same language: blocks now, text later.",
+      "summary": "Two accents of the same language: blocks you know, then Python on the hub.",
       "lessons": [
         {
           "id": "blocks",
@@ -164,8 +164,8 @@
         },
         {
           "id": "sameidea",
-          "title": "The Same Idea, Two Ways",
-          "file": "spike/02-the-same-idea-two-ways.md"
+          "title": "Putting Python on the Hub",
+          "file": "spike/02-putting-python-on-the-hub.md"
         },
         {
           "id": "python",

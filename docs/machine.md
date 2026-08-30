@@ -124,12 +124,29 @@ tell the reader to open a program that is not installed.
 | LibreOffice Writer | Basics | yes |
 | **Arduino IDE** | all 5 Arduino lessons | **NO** |
 | **DOSBox** | Games: Keen and Wolfenstein | **NO** |
-| **LEGO SPIKE** | all 3 Spike lessons | **NO**, and there is no Linux build |
+| **LEGO SPIKE app** | not used - replaced by Pybricks | no Linux build exists |
+| Pybricks | all 3 Spike lessons | yes - it is a website, nothing to install |
 
-There is no `~/Arduino` sketchbook folder either, because the IDE has never
-run. LEGO publish no Linux SPIKE application at all: the realistic routes are
-the web app in Chromium, or Pybricks. Until one is chosen, the Spike lessons
-describe software that cannot be opened.
+There is no `~/Arduino` sketchbook folder either, because the IDE has never run.
+
+### Pybricks, for the hub
+
+LEGO publish no Linux SPIKE application, so the Spike lessons use **Pybricks**
+instead. Verified against pybricks.com:
+
+- It is a **website**, `code.pybricks.com`. Nothing is installed on the computer.
+- It needs **Chrome, Edge or Chromium**, because it talks to the hub through
+  Web Bluetooth. Chromium is installed here. It will not work in every browser.
+- Linux is a supported platform.
+- The SPIKE Prime hub is supported, listed as the **Prime Hub**.
+- Installing Pybricks **replaces the LEGO firmware** on the hub. It is fully
+  reversible from the same site: tools menu, *Restore official LEGO firmware*.
+- The first install needs a **microUSB cable**. After that, programs go over
+  Bluetooth with no cable.
+- The language is **MicroPython**.
+
+Bluetooth on this machine: controller `hci0` present, not blocked,
+`bluetooth.service` active.
 
 ## The home folder
 
