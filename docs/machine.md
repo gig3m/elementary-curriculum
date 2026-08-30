@@ -1,12 +1,22 @@
 # This machine
 
-> **Read this first.** These facts were read off *a* machine running Omarchy —
-> an MSI desktop, chassis type `desktop`, no battery. The keybindings are
-> Omarchy defaults and should hold on any Omarchy install, but the installed
-> programs and the physical description are not guaranteed to match the machine
-> the reader is actually sitting at. Before handing the course to a new reader,
-> run `tools/lint-lessons.py --binds` on **their** machine: it re-reads the
-> bindings and reports any that no longer exist.
+> **These facts are from the wrong machine.** They were read off `thanos`
+> (user `kyle`), an MSI desktop. The reader works on **`bumblebee`** (user
+> `elliot`), which has not been checked yet.
+>
+> Omarchy's default keybindings should carry across, but the installed
+> programs, the username in every path, the chassis and the hardware are all
+> unverified there. Some lessons currently print `/home/kyle` and
+> `kyle@omarchy`, which will be wrong on his screen.
+>
+> To fix this, run the gatherer against his machine and update this file from
+> what it prints:
+>
+> ```bash
+> ssh elliot@bumblebee 'bash -s' < tools/machine-facts.sh
+> ```
+>
+> Then `tools/lint-lessons.py --binds --software` on that machine to confirm.
 
 Every `> [!machine] On your computer` callout must be true of the machine the
 reader is sitting at. **Nothing in this file may be guessed.** Each line below
